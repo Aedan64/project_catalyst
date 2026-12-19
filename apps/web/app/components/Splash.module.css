@@ -1,0 +1,139 @@
+.page {
+  --red: #ee323a;
+  --teal: #1f2f2f;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 6vw;
+  color: white;
+  background: radial-gradient(ellipse at 50% 34%, #1f2f2f88, transparent 56%), #000;
+}
+
+.bar, .brand, .actions, .actions > *, .dialog a {
+  display: flex;
+  align-items: center;
+}
+
+.bar {
+  justify-content: space-between;
+  font-size: .8rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #bbc5c5;
+  padding-block: 1.8rem;
+  border-bottom: 1px solid var(--teal);
+}
+
+.brand {
+  gap: .8rem;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  letter-spacing: .08em;
+}
+
+footer.bar {
+  border: 0;
+  border-top: 1px solid var(--teal);
+  font-size: .72rem;
+  color: #9eacac;
+}
+
+.hero {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  padding: 2.5rem 0 4rem;
+}
+
+.wings {
+  width: min(78vw, 28rem, 53vh);
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 7.6vw, 7.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: .98;
+  letter-spacing: -.05em;
+}
+
+.hero h1 > span { white-space: nowrap; }
+.dot { color: var(--red); }
+
+.hero p, .dialog p {
+  margin-top: 1.25rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  line-height: 1.45;
+  color: #c4cdcd;
+  text-wrap: balance;
+}
+
+.actions {
+  margin-top: 2.25rem;
+  gap: 1rem;
+}
+
+.actions > *, .dialog a {
+  justify-content: center;
+  gap: .75rem;
+  width: 16rem;
+  min-height: 3.75rem;
+  padding: .75rem;
+  border: 1px solid #547070;
+  border-radius: .45rem;
+  background: var(--teal);
+  color: white;
+  font-weight: bold;
+  font-size: 1.125rem;
+  cursor: pointer;
+  transition: filter .2s;
+}
+
+.actions .primary {
+  background: var(--red);
+  border-color: var(--red);
+  color: black;
+}
+
+.actions svg {
+  width: 1.4rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.actions > :hover, .dialog a:hover { filter: brightness(1.25); }
+.page :focus-visible { outline: 3px solid white; outline-offset: 4px; }
+
+.dialog {
+  width: min(26rem, 90vw);
+  margin: auto;
+  padding: 2rem;
+  color: white;
+  background: #000;
+  border: 1px solid #547070;
+  border-radius: .75rem;
+}
+
+.dialog::backdrop { background: #000c; }
+.dialog h2 { font-size: 1.5rem; font-weight: bold; }
+.dialog a { width: 100%; margin-top: 1rem; }
+.dialog button { float: right; font-size: 2rem; line-height: 1; cursor: pointer; }
+
+@media (max-width: 640px) {
+  .bar { font-size: .65rem; letter-spacing: .05em; padding-block: 1.25rem; }
+  .brand { font-size: .9rem; gap: .45rem; letter-spacing: .03em; }
+  .brand img { width: 1.6rem; }
+  .hero { padding-block: 2rem; }
+  .hero h1 { font-size: 14vw; }
+  .hero h1 > span { display: block; }
+  .actions { flex-direction: column; width: min(100%, 22rem); margin-top: 1.75rem; }
+  .actions > * { width: 100%; }
+  footer.bar { flex-direction: column; gap: .5rem; letter-spacing: .06em; font-size: .65rem; }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" fill="none">
+  <g stroke="#456060" transform="translate(250 130)">
+    <circle r="119" stroke-dasharray="1.23 5" stroke-width="7"/>
+    <circle r="108"/>
+    <circle r="94" stroke-dasharray="2 6"/>
+    <path stroke="#ee323a" stroke-width="3" d="M0-128v15M0 128v-15"/>
+  </g>
+  <g id="wing" fill="#fff" stroke="black" stroke-width="4">
+    <path d="M191 103 3 64l30 34 154 27Z"/>
+    <path d="M187 124 43 99l27 30 122 16Z"/>
+    <path d="M192 145 82 131l26 26 95 7Z"/>
+    <path d="M203 164 122 158l24 22h74Z"/>
+  </g>
+  <use href="#wing" transform="translate(500) scale(-1 1)"/>
+  <g stroke="#fff" stroke-width="3">
+    <path d="m178 117 72 70 72-70m-113-3 41 73 41-73M250 115v72"/>
+  </g>
+  <g fill="#ee323a" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M174 124a76 76 0 0 1 152 0q-20-17-36-4h-80q-16-13-36 4Z"/>
+    <path d="M209 121q1-72 41-73 40 1 41 73-20-17-41-3-21-14-41 3Z"/>
+    <path d="M250 48v70" />
+    <path d="m250 162 8 18 21 2-16 14 5 20-18-11-18 11 5-20-16-14 21-2Z"/>
+  </g>
+</svg>
