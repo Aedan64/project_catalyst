@@ -7,6 +7,7 @@
   padding-inline: 6vw;
   color: white;
   background: radial-gradient(ellipse at 50% 34%, #1f2f2f88, transparent 56%), #000;
+  isolation: isolate;
 }
 
 .bar, .brand, .actions, .actions > *, .dialog a {
@@ -48,9 +49,15 @@ footer.bar {
   padding: 2.5rem 0 4rem;
 }
 
-.wings {
-  width: min(78vw, 28rem, 53vh);
-  margin-bottom: 2rem;
+.hex {
+  transform: translate(20%, 42%);
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: clamp(200px, 50vw, 10000px);
+  height: auto;
+  pointer-events: none;
+  z-index: -1;
 }
 
 .hero h1 {
@@ -127,6 +134,7 @@ footer.bar {
 .dialog button { float: right; font-size: 2rem; line-height: 1; cursor: pointer; }
 
 @media (max-width: 640px) {
+  .hex {width: 120vw; transform: translate(25%, 42%);}
   .bar { font-size: .65rem; letter-spacing: .05em; padding-block: 1.25rem; }
   .brand { font-size: .9rem; gap: .45rem; letter-spacing: .03em; }
   .brand img { width: 1.6rem; }

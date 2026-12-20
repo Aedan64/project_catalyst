@@ -15,6 +15,7 @@ export default function Splash() {
 
   return (
     <div className={styles.page}>
+      <Image className={styles.hex} src="/hexgray.png" alt="" width={2000} height={2000} />
       <header className={styles.bar}>
         <span className={styles.brand}>
           <Image src="/favicon.ico" alt="" width={35} height={27} />
@@ -23,7 +24,7 @@ export default function Splash() {
         <span>SOF Week 2027</span>
       </header>
       <main className={styles.hero}>
-        <Image className={styles.wings} src="/wings.svg" alt="" width={500} height={260} priority />
+        <Image className={styles.wings} src="/warriorsfirst.png" alt="" width={500} height={260} priority />
         <h1>Earn your <span>wings<span className={styles.dot}>.</span></span></h1>
         <p>Download the mobile app or continue in your browser.</p>
         <div className={styles.actions}>
@@ -38,7 +39,9 @@ export default function Splash() {
               <path d="M3 12h17m-7-7 7 7-7 7"/>
             </svg>
           </CampaignLink>
+          
         </div>
+        
       </main>
       <footer className={styles.bar}>
         <span>By Morgan 6</span>
